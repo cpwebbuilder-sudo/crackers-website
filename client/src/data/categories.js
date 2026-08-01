@@ -1,0 +1,68 @@
+const categories = [
+  {
+    id: 1,
+    name: "Sparklers",
+    slug: "sparklers",
+    productCount: 18,
+    image: "/images/categories/sparklers.jpg",
+    description: "Bright and colourful sparklers for festive celebrations.",
+  },
+  {
+    id: 2,
+    name: "Flower Pots",
+    slug: "flower-pots",
+    productCount: 14,
+    image: "/images/categories/flower-pots.jpg",
+    description: "Beautiful ground fountains with colourful sparkling effects.",
+  },
+  {
+    id: 3,
+    name: "Ground Chakkars",
+    slug: "ground-chakkars",
+    productCount: 12,
+    image: "/images/categories/ground-chakkars.jpg",
+    description: "Popular spinning crackers with bright circular effects.",
+  },
+  {
+    id: 4,
+    name: "Rockets",
+    slug: "rockets",
+    productCount: 16,
+    image: "/images/categories/rockets.jpg",
+    description: "Exciting aerial rockets for spectacular celebrations.",
+  },
+  {
+    id: 5,
+    name: "Fancy Crackers",
+    slug: "fancy-crackers",
+    productCount: 24,
+    image: "/images/categories/fancy-crackers.jpg",
+    description: "Premium fancy crackers with colourful festive effects.",
+  },
+  {
+    id: 6,
+    name: "Sky Shots",
+    slug: "sky-shots",
+    productCount: 20,
+    image: "/images/categories/sky-shots.jpg",
+    description: "Multi-shot aerial fireworks for memorable celebrations.",
+  },
+  {
+    id: 7,
+    name: "Kids Crackers",
+    slug: "kids-crackers",
+    productCount: 15,
+    image: "/images/categories/kids-crackers.jpg",
+    description: "A selected range of festive products for family occasions.",
+  },
+  {
+    id: 8,
+    name: "Gift Boxes",
+    slug: "gift-boxes",
+    productCount: 10,
+    image: "/images/categories/gift-boxes.jpg",
+    description: "Assorted cracker collections packed for celebrations.",
+  },
+];
+
+export default categories;
